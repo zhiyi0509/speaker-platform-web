@@ -1,1 +1,5 @@
-# speaker-platform-web
+# 宣講認領平台（網頁）
+
+這裡只放手機網頁，不含任何名單或個人資料。
+
+請勿上傳試算表、名單、密碼或 LINE Channel secret。
